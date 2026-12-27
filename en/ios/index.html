@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dziennik for iPhone — private test build</title>
+  <meta name="description" content="Private iOS port of Dziennik (SwiftUI). Test build, not on the App Store.">
+  <meta name="theme-color" content="#0C0D11">
+  <link rel="icon" type="image/png" sizes="64x64" href="../../assets/icon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../" aria-label="Dziennik — home">
+        <img src="../../assets/icon-64.png" alt="" width="30" height="30">
+        <span>Dziennik</span>
+      </a>
+      <div class="header-actions">
+        <a class="lang" href="../../ios/" hreflang="pl" lang="pl">PL</a>
+        <a class="btn btn-ghost btn-sm" href="../../en/">Home page</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <p class="eyebrow">Private test build · iOS 16+</p>
+    <h1>Dziennik on iPhone</h1>
+    <p class="lead">The SwiftUI port of Dziennik. Same eduVULCAN data and the same features as on Android, without the App Store and without widgets. It was made for private testing and is not linked from the main page.</p>
+    <p class="status-pill">As of 27 December 2026 · version 0.0.10 · build ios-10</p>
+
+    <section class="doc-section">
+      <h2>What is done and what is not</h2>
+      <div class="doc-grid">
+        <div class="doc-card">
+          <h3>Works</h3>
+          <ul class="ok">
+            <li>eduVULCAN sign-in (hidden browser, two-step form),</li>
+            <li>Home, grades (list, summary, averages, excluded subjects), timetable, attendance (day, summary, months),</li>
+            <li>exams, homework, remarks, announcements, meetings,</li>
+            <li>messages: inboxes, search, trash, restore, reply and forward, address book, drafts, attachments,</li>
+            <li>settings: themes (dark, AMOLED, glass, light), accent, language PL/EN, notifications, quiet hours, reminders, attendance threshold, accounts,</li>
+            <li>family view, school, school plans (Optivum and favourites), PDF/CSV report, .ics export,</li>
+            <li>local notifications: daily timetable, exam and homework reminders, new grades, messages, attendance, remarks, announcements, lucky numbers; a “Reply” action in message notifications,</li>
+            <li>unit tests and CI (GitHub Actions).</li>
+          </ul>
+        </div>
+        <div class="doc-card">
+          <h3>Deliberately skipped</h3>
+          <ul class="no">
+            <li>iOS widgets,</li>
+            <li>auto-updates and the “Check for updates” button,</li>
+            <li>app integrity check,</li>
+            <li>Siri shortcuts and quick actions,</li>
+            <li>the exact 18:02 lucky-number alarm (iOS does not guarantee exact background timing),</li>
+            <li>an App Store / TestFlight release (needs a paid Apple Developer account).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Where to get the IPA</h2>
+      <p>The source repo is private. The latest build is release <strong>ios-10</strong> in the private repository; if there is no release yet, the IPA sits in the artifact of the latest green <strong>Actions → iOS</strong> run (artifacts expire after 90 days). Always pick the release with the highest <code>ios-N</code> number.</p>
+      <ol>
+        <li>Sign in on GitHub with an account that has access to <strong>Adasieqk/dziennik</strong>.</li>
+        <li>Open <strong>Releases</strong> and download <strong>Dziennik-ios.ipa</strong> from the release tagged <code>ios-N</code>.</li>
+        <li>Download it on the Windows PC you will use to install the app on the iPhone.</li>
+      </ol>
+      <div class="download-actions">
+        <a class="btn btn-primary" href="https://github.com/Adasieqk/dziennik/releases/tag/ios-10">Release ios-10</a>
+        <a class="btn btn-ghost" href="https://github.com/Adasieqk/dziennik/blob/main/ios/INSTRUKCJA_TESTOWANIA.md">Testing guide (PL)</a>
+        <a class="btn btn-ghost" href="https://github.com/Adasieqk/dziennik/actions/workflows/ios.yml">Actions → iOS</a>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Installing on the iPhone</h2>
+      <ol>
+        <li><strong>Set up the PC.</strong> Install iTunes and iCloud for Windows from Apple’s installers (not from the Microsoft Store) and <a class="inline" href="https://sideloadly.io">Sideloadly</a>, then connect the iPhone with a cable and trust the computer.</li>
+        <li><strong>Turn on Developer Mode</strong> on the iPhone: Settings → Privacy &amp; Security → Developer Mode (iOS 16 and newer).</li>
+        <li><strong>Sign and sideload the IPA</strong> with a free, personal Apple ID in Sideloadly or AltStore. School- or work-managed accounts usually do not allow sideloading.</li>
+        <li><strong>Update the app</strong> by downloading the new <code>ios-N</code> release and installing it over the old version; settings and data stay in place.</li>
+      </ol>
+      <p>The IPA is unsigned, so it cannot be installed directly. iOS 16.0 or newer is required. Details, including signing and troubleshooting, are in the testing guide.</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>Notes</h2>
+      <p>The app has been built and tested in CI (simulator and archive). Testing on a real iPhone with a real eduVULCAN account is the first on-device test.</p>
+      <p>This page is hidden: there is no link to it from the main page, it is not in the sitemap, and it carries <code>noindex, nofollow</code>. The links above point to the private repository and only work when signed in to an account with access.</p>
+    </section>
+
+    <p class="doc-foot"><a href="../../en/">← Home page</a> · <a href="../../ios/" hreflang="pl" lang="pl">Polski</a></p>
+  </main>
+</body>
+</html>

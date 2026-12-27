@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dziennik — szkolny dziennik na Androida</title>
+  <meta name="description" content="Nieoficjalna aplikacja na Androida do eduVULCAN: plan lekcji z zastępstwami, oceny i średnia, frekwencja, sprawdziany, powiadomienia i szczęśliwy numerek. Za darmo, bez reklam.">
+  <meta name="theme-color" content="#0C0D11">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="alternate" hreflang="pl" href="./">
+  <link rel="alternate" hreflang="en" href="en/">
+  <link rel="alternate" hreflang="x-default" href="./">
+  <link rel="canonical" href="https://adasieqk.github.io/dziennik-releases/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adasieqk.github.io/dziennik-releases/">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Dziennik — szkolny dziennik na Androida">
+  <meta property="og:description" content="Plan lekcji z zastępstwami, oceny ze średnią, frekwencja i szczęśliwy numerek na jednym ekranie. Za darmo, bez reklam.">
+  <meta property="og:image" content="https://adasieqk.github.io/dziennik-releases/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Dziennik — strona główna">
+        <img src="assets/icon-64.png" alt="" width="30" height="30">
+        <span>Dziennik</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <a href="#funkcje">Funkcje</a>
+        <a href="#wyglad">Wygląd</a>
+        <a href="#pobierz">Pobierz</a>
+      </nav>
+      <div class="header-actions">
+        <a class="lang" href="en/" hreflang="en" lang="en">EN</a>
+        <a class="btn btn-primary btn-sm" href="#pobierz">Pobierz</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Twój dziennik,<br><span class="accent">po ludzku.</span></h1>
+          <p class="lead">Plan lekcji z zastępstwami, oceny ze średnią, frekwencja i szczęśliwy numerek na jednym ekranie. Aplikacja na Androida dla uczniów ZS nr 1 w Gorlicach — za darmo i bez reklam.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="https://github.com/Adasieqk/dziennik-releases/releases/latest/download/Dziennik.apk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Pobierz dla Androida
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#funkcje">Zobacz w akcji</a>
+          </div>
+          <p class="hero-meta">Wersja <span data-rel-version>0.1.37</span> · <span data-rel-size>3,5 MB</span> · Android 8.0 lub nowszy</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="device" role="img" aria-label="Ekran Start aplikacji Dziennik: frekwencja 92,4%, średnia 4,38, numerki 7 i 21, najnowsze oceny, plan lekcji na dziś z zastępstwem i odwołaną lekcją oraz nadchodzące sprawdziany.">
+            <span class="device-btn device-btn-vol" aria-hidden="true"></span>
+            <span class="device-btn device-btn-pwr" aria-hidden="true"></span>
+            <div class="device-screen">
+              <div class="app-view">
+                <div class="app-top">
+                  <span class="app-title">Start</span>
+                  <span class="app-avatar">JK</span>
+                </div>
+                <div class="app-body">
+                  <div class="app-card app-profile">
+                    <span class="app-avatar app-avatar-lg">JK</span>
+                    <div>
+                      <div class="app-name">Jan Kowalski</div>
+                      <div class="app-sub">klasa 3A · nr 14</div>
+                    </div>
+                  </div>
+                  <div class="app-stats">
+                    <div class="app-stat"><span>Frekwencja</span><b>92,4<small>%</small></b></div>
+                    <div class="app-stat"><span>Średnia</span><b style="color:#7CC45A">4,38</b></div>
+                    <div class="app-stat"><span>Numerki</span><b>7, 21</b></div>
+                  </div>
+                  <div class="app-card">
+                    <div class="app-card-head"><b>Najnowsze oceny</b><span>wszystkie ›</span></div>
+                    <div class="app-row"><span>Matematyka</span><span class="badges"><i class="g g5">5</i><i class="g g4">4</i></span></div>
+                    <div class="app-row"><span>Język angielski</span><span class="badges"><i class="g g5">5</i><i class="g g6">6</i><i class="g g5">5</i></span></div>
+                    <div class="app-row"><span>Fizyka</span><span class="badges"><i class="g g3">3</i></span></div>
+                  </div>
+                  <div class="app-card">
+                    <div class="app-card-head"><b>Dziś · poniedziałek</b><span>Plan ›</span></div>
+                    <ol class="app-plan">
+                      <li><span class="num">1.</span><span class="subj">Matematyka</span><span class="room">204</span><span class="time">08:00–08:45</span></li>
+                      <li><span class="num">2.</span><span class="subj">Język polski</span><span class="room">205</span><span class="time">08:55–09:40</span></li>
+                      <li class="changed"><span class="num">3.</span><span class="subj">Fizyka</span><span class="room">12</span><span class="time">09:50–10:35</span></li>
+                      <li><span class="num">4.</span><span class="subj">Wychowanie fizyczne</span><span class="room">sg</span><span class="time">10:45–11:30</span></li>
+                      <li class="cancelled"><span class="num">5.</span><span class="subj">Historia</span><span class="room">108</span><span class="time">11:40–12:25</span></li>
+                    </ol>
+                  </div>
+                  <div class="app-card">
+                    <div class="app-card-head"><b>Nadchodzące sprawdziany</b><span>więcej ›</span></div>
+                    <div class="app-row"><span>Sprawdzian · Matematyka</span><span class="when">16 gru</span></div>
+                    <div class="app-row"><span>Kartkówka · Fizyka</span><span class="when">18 gru</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="app-tabs" aria-hidden="true">
+                <div class="app-tab on">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg></span>
+                  <span>Start</span>
+                </div>
+                <div class="app-tab">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="2.4"/></svg></span>
+                  <span>Oceny</span>
+                </div>
+                <div class="app-tab">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+                  <span>Plan</span>
+                </div>
+                <div class="app-tab">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+                  <span>Więcej</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="funkcje">
+      <div class="wrap">
+        <div class="tour-grid" data-tour>
+          <div class="tour-device">
+            <div class="device">
+              <span class="device-btn device-btn-vol" aria-hidden="true"></span>
+              <span class="device-btn device-btn-pwr" aria-hidden="true"></span>
+              <div class="device-screen">
+
+                <div class="app-view">
+                  <section class="screen-pane" id="pane-home" data-screen-pane="home" role="tabpanel" aria-label="Ekran Start">
+                    <div class="app-top">
+                      <span class="app-title">Start</span>
+                      <span class="app-avatar">JK</span>
+                    </div>
+                    <div class="app-body">
+                      <div class="app-card app-profile">
+                        <span class="app-avatar app-avatar-lg">JK</span>
+                        <div>
+                          <div class="app-name">Jan Kowalski</div>
+                          <div class="app-sub">klasa 3A · nr 14</div>
+                        </div>
+                      </div>
+                      <div class="app-stats">
+                        <div class="app-stat"><span>Frekwencja</span><b>92,4<small>%</small></b></div>
+                        <div class="app-stat"><span>Średnia</span><b style="color:#7CC45A">4,38</b></div>
+                        <div class="app-stat"><span>Numerki</span><b>7, 21</b></div>
+                      </div>
+                      <div class="app-card">
+                        <div class="app-card-head"><b>Najnowsze oceny</b><span>wszystkie ›</span></div>
+                        <div class="app-row"><span>Matematyka</span><span class="badges"><i class="g g5">5</i><i class="g g4">4</i></span></div>
+                        <div class="app-row"><span>Język angielski</span><span class="badges"><i class="g g5">5</i><i class="g g6">6</i><i class="g g5">5</i></span></div>
+                        <div class="app-row"><span>Fizyka</span><span class="badges"><i class="g g3">3</i></span></div>
+                      </div>
+                      <div class="app-card">
+                        <div class="app-card-head"><b>Dziś · poniedziałek</b><span>Plan ›</span></div>
+                        <ol class="app-plan">
+                          <li><span class="num">1.</span><span class="subj">Matematyka</span><span class="room">204</span><span class="time">08:00–08:45</span></li>
+                          <li><span class="num">2.</span><span class="subj">Język polski</span><span class="room">205</span><span class="time">08:55–09:40</span></li>
+                          <li class="changed"><span class="num">3.</span><span class="subj">Fizyka</span><span class="room">12</span><span class="time">09:50–10:35</span></li>
+                          <li><span class="num">4.</span><span class="subj">Wychowanie fizyczne</span><span class="room">sg</span><span class="time">10:45–11:30</span></li>
+                          <li class="cancelled"><span class="num">5.</span><span class="subj">Historia</span><span class="room">108</span><span class="time">11:40–12:25</span></li>
+                        </ol>
+                      </div>
+                      <div class="app-card">
+                        <div class="app-card-head"><b>Nadchodzące sprawdziany</b><span>więcej ›</span></div>
+                        <div class="app-row"><span>Sprawdzian · Matematyka</span><span class="when">16 gru</span></div>
+                        <div class="app-row"><span>Kartkówka · Fizyka</span><span class="when">18 gru</span></div>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="screen-pane" id="pane-grades" data-screen-pane="grades" role="tabpanel" aria-label="Ekran Oceny" hidden>
+                    <div class="app-top">
+                      <span class="app-title">Oceny</span>
+                      <span class="app-avatar">JK</span>
+                    </div>
+                    <div class="app-body">
+                      <div class="app-toptabs" aria-hidden="true"><span class="on">Oceny</span><span>Podsumowanie</span></div>
+                      <div class="app-seg" aria-hidden="true"><span class="on">Semestr 1</span><span>Semestr 2</span></div>
+                      <div class="app-card app-subject">
+                        <div class="subject-head">
+                          <span class="subject-bar" style="background:#7CC45A"></span>
+                          <div class="subject-main"><b>Matematyka</b><small>2 oceny</small></div>
+                          <span class="subject-avg" style="color:#7CC45A">4,50</span>
+                        </div>
+                        <div class="grade-row"><i class="g g-lg g5">5</i><div><b>Sprawdzian</b><small>12 gru</small></div></div>
+                        <div class="grade-row"><i class="g g-lg g4">4</i><div><b>Kartkówka</b><small>5 gru</small></div></div>
+                      </div>
+                      <div class="app-card app-subject">
+                        <div class="subject-head">
+                          <span class="subject-bar" style="background:#49B36B"></span>
+                          <div class="subject-main"><b>Język angielski</b><small>3 oceny</small><span class="badges"><i class="g g5">5</i><i class="g g6">6</i><i class="g g5">5</i></span></div>
+                          <span class="subject-avg" style="color:#49B36B">5,33</span>
+                        </div>
+                      </div>
+                      <div class="app-card app-subject">
+                        <div class="subject-head">
+                          <span class="subject-bar" style="background:#C9C24E"></span>
+                          <div class="subject-main"><b>Fizyka</b><small>3 oceny</small><span class="badges"><i class="g g3">3</i><i class="g g4">4</i><i class="g g3">3</i></span></div>
+                          <span class="subject-avg" style="color:#C9C24E">3,33</span>
+                        </div>
+                      </div>
+                      <div class="app-card app-subject">
+                        <div class="subject-head">
+                          <span class="subject-bar" style="background:#7CC45A"></span>
+                          <div class="subject-main"><b>Historia</b><small>2 oceny</small><span class="badges"><i class="g g5">5</i><i class="g g4">4</i></span></div>
+                          <span class="subject-avg" style="color:#7CC45A">4,50</span>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="screen-pane plan-pane" id="pane-plan" data-screen-pane="plan" role="tabpanel" aria-label="Ekran Plan lekcji" hidden>
+                    <div class="app-top">
+                      <span class="app-title">Plan lekcji</span>
+                      <span class="app-avatar">JK</span>
+                    </div>
+                    <div class="app-body">
+                      <div class="plan-list">
+                        <div class="lesson-row">
+                          <span class="lesson-num">1</span>
+                          <div class="app-card lesson-card"><div class="lesson-time"><span>08:00</span><span>08:45</span></div><div class="lesson-info"><b>Matematyka</b><small>204 · mgr Nowak</small></div></div>
+                        </div>
+                        <div class="lesson-row">
+                          <span class="lesson-num">2</span>
+                          <div class="app-card lesson-card"><div class="lesson-time"><span>08:55</span><span>09:40</span></div><div class="lesson-info"><b>Język polski</b><small>205 · mgr Wójcik</small></div></div>
+                        </div>
+                        <div class="lesson-row">
+                          <span class="lesson-num">3</span>
+                          <div class="app-card lesson-card changed"><div class="lesson-time"><span>09:50</span><span>10:35</span></div><div class="lesson-info"><b>Fizyka</b><small>12 · mgr Lis · zmiana</small></div></div>
+                        </div>
+                        <div class="lesson-row current">
+                          <span class="lesson-num">4</span>
+                          <div class="app-card lesson-card current"><div class="lesson-time"><span>10:45</span><span>11:30</span></div><div class="lesson-info"><b>Biologia</b><small>208 · mgr Zając</small></div><span class="lesson-left">jeszcze 18 min</span></div>
+                        </div>
+                        <div class="lesson-row">
+                          <span class="lesson-num">5</span>
+                          <div class="app-card lesson-card cancelled"><div class="lesson-time"><span>11:40</span><span>12:25</span></div><div class="lesson-info"><b>Historia</b><small>108 · mgr Krawczyk · odwołane</small></div></div>
+                        </div>
+                        <div class="lesson-row">
+                          <span class="lesson-num">6</span>
+                          <div class="app-card lesson-card"><div class="lesson-time"><span>12:35</span><span>13:20</span></div><div class="lesson-info"><b>Wychowanie fizyczne</b><small>sg · mgr Mazur</small></div></div>
+                        </div>
+                      </div>
+                      <div class="app-datebar" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 6-6 6 6 6"/></svg>
+                        <span>poniedziałek, 14 grudnia</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6 6 6-6 6"/></svg>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="screen-pane" id="pane-more" data-screen-pane="more" role="tabpanel" aria-label="Ekran Więcej" hidden>
+                    <div class="app-top">
+                      <span class="app-title">Więcej</span>
+                      <span class="app-avatar">JK</span>
+                    </div>
+                    <div class="app-body">
+                      <div class="more-list">
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 7.2 8.2 5.8 8.2-5.8"/></svg><span>Wiadomości</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9.5 14 5 5M14.5 14l-5 5"/></svg><span>Sprawdziany</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>Zadania domowe</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.3 12.4 2.5 2.5 4.9-5.2"/></svg><span>Frekwencja</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.6 5 2.6-1.5-7"/></svg><span>Uwagi i osiągnięcia</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h2l9 4V5L7 9H5a1 1 0 0 0-1 1Z"/><path d="M19 9.5a3.5 3.5 0 0 1 0 5"/></svg><span>Ogłoszenia</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M21 20c0-2.8-1.9-5.1-4.5-5.7"/></svg><span>Zebrania</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg><span>Szkoła</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Plany szkoły</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Ustawienia</span></div>
+                        <div class="more-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="7.8" r="0.8" fill="currentColor" stroke="none"/></svg><span>O aplikacji</span></div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+
+                <div class="app-tabs" role="tablist" aria-label="Ekrany aplikacji">
+                  <button type="button" class="app-tab on" role="tab" aria-selected="true" aria-controls="pane-home" data-screen-btn="home">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg></span>
+                    <span>Start</span>
+                  </button>
+                  <button type="button" class="app-tab" role="tab" aria-selected="false" aria-controls="pane-grades" data-screen-btn="grades">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="2.4"/></svg></span>
+                    <span>Oceny</span>
+                  </button>
+                  <button type="button" class="app-tab" role="tab" aria-selected="false" aria-controls="pane-plan" data-screen-btn="plan">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+                    <span>Plan</span>
+                  </button>
+                  <button type="button" class="app-tab" role="tab" aria-selected="false" aria-controls="pane-more" data-screen-btn="more">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+                    <span>Więcej</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-intro">
+            <h2>Kliknij i zobacz, jak to działa</h2>
+            <p class="sub">To nie zrzut ekranu. Przełączaj zakładki w telefonie albo wybierz punkt z listy.</p>
+          </div>
+
+          <div class="tour-list" aria-label="Ekrany aplikacji">
+            <button type="button" class="tour-item is-active" data-screen-btn="home" aria-pressed="true">
+              <span class="tour-item-title">Start</span>
+              <span class="tour-item-text">Wszystko, co ważne dziś: średnia, frekwencja, numerek, najnowsze oceny, plan z zastępstwami i nadchodzące sprawdziany na jednym ekranie.</span>
+            </button>
+            <button type="button" class="tour-item" data-screen-btn="grades" aria-pressed="false">
+              <span class="tour-item-title">Oceny</span>
+              <span class="tour-item-text">Średnia ważona albo zwykła, oceny przewidywane i końcowe, kolory stopni oraz przedmioty wykluczone z liczenia. Do tego podsumowanie i raport w PDF lub CSV.</span>
+            </button>
+            <button type="button" class="tour-item" data-screen-btn="plan" aria-pressed="false">
+              <span class="tour-item-title">Plan i zastępstwa</span>
+              <span class="tour-item-text">Plan na dziś i cały tydzień z salami i nauczycielami. Zmiany mają złote tło, odwołane lekcje są przekreślone, a cały tydzień dodasz do kalendarza plikiem .ics.</span>
+            </button>
+            <button type="button" class="tour-item" data-screen-btn="more" aria-pressed="false">
+              <span class="tour-item-title">Frekwencja, sprawdziany, wiadomości</span>
+              <span class="tour-item-text">Więcej mieści resztę: frekwencję z kalkulatorem „Ile mogę opuścić?”, zadania domowe, wiadomości, uwagi, ogłoszenia, zebrania, plany szkoły i ustawienia.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="more-block">
+          <h3 class="more-title">Poza tym w środku</h3>
+          <ul class="more-grid">
+            <li><b>Powiadomienia</b><span>Nowe oceny, wiadomości, zastępstwa, uwagi, ogłoszenia i numerki. Plan na dziś o wybranej godzinie, przypomnienia wieczorem przed sprawdzianem i zadaniem oraz godziny ciszy.</span></li>
+            <li><b>Widżety i skróty</b><span>Widżet z planem na dziś lub jutro i szczęśliwym numerkiem na ekranie głównym. Skróty z ikony aplikacji do planu, ocen, frekwencji i najbliższego sprawdzianu.</span></li>
+            <li><b>Wiadomości</b><span>Skrzynka odbiorcza, wysłane i kosz, odpowiedzi, przekazywanie dalej, załączniki i książka adresowa. Odpowiesz też prosto z powiadomienia.</span></li>
+            <li><b>Sprawdziany i zadania</b><span>Terminy, typy i uwagi nauczyciela. Sprawdzian wpisany mniej niż tydzień przed terminem jest oznaczony jako pilny, a przypomnienie przyjdzie dzień wcześniej.</span></li>
+            <li><b>Prywatność i konta</b><span>Blokada odciskiem palca, twarzą albo PIN-em telefonu. Wiele kont i uczniów w jednym miejscu, a dane zostają na telefonie.</span></li>
+            <li><b>Rodzina i szkoła</b><span>Widok rodzinny, plany szkoły (Optivum i ulubione), ogłoszenia, zebrania i księga adresowa. Do tego raport ocen i frekwencji w PDF lub CSV.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="wyglad">
+      <div class="wrap" data-showcase>
+        <div class="section-center">
+          <h2>Cztery motywy, dziesięć akcentów</h2>
+          <p class="sub">Ciemny wieczorem, jasny w dzień, AMOLED na oszczędzanie baterii albo szkło, jeśli lubisz. Przełączaj motywy strzałkami i klikaj kolory — podgląd zmienia się na żywo.</p>
+        </div>
+
+        <div class="showcase">
+          <button type="button" class="arrow arrow-prev" data-theme-prev aria-label="Poprzedni motyw">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg>
+          </button>
+
+          <div class="showcase-stage">
+            <div class="device theme-device" data-theme-device data-theme="dark" role="img" aria-label="Podgląd wyglądu aplikacji w wybranym motywie i kolorze akcentu.">
+              <span class="device-btn device-btn-vol" aria-hidden="true"></span>
+              <span class="device-btn device-btn-pwr" aria-hidden="true"></span>
+              <div class="device-screen">
+                <div class="app-view">
+                  <div class="app-top">
+                    <span class="app-title">Start</span>
+                    <span class="app-avatar">JK</span>
+                  </div>
+                  <div class="app-body">
+                    <div class="app-card app-profile">
+                      <span class="app-avatar app-avatar-lg">JK</span>
+                      <div>
+                        <div class="app-name">Jan Kowalski</div>
+                        <div class="app-sub">klasa 3A · nr 14</div>
+                      </div>
+                    </div>
+                    <div class="app-stats">
+                      <div class="app-stat"><span>Frekwencja</span><b>92,4<small>%</small></b></div>
+                      <div class="app-stat"><span>Średnia</span><b style="color:#7CC45A">4,38</b></div>
+                      <div class="app-stat"><span>Numerki</span><b>7, 21</b></div>
+                    </div>
+                    <div class="app-card">
+                      <div class="app-card-head"><b>Najnowsze oceny</b><span>wszystkie ›</span></div>
+                      <div class="app-row"><span>Matematyka</span><span class="badges"><i class="g g5">5</i><i class="g g4">4</i></span></div>
+                      <div class="app-row"><span>Język angielski</span><span class="badges"><i class="g g5">5</i><i class="g g6">6</i><i class="g g5">5</i></span></div>
+                      <div class="app-row"><span>Fizyka</span><span class="badges"><i class="g g3">3</i></span></div>
+                    </div>
+                    <div class="app-card">
+                      <div class="app-card-head"><b>Dziś · poniedziałek</b><span>Plan ›</span></div>
+                      <ol class="app-plan">
+                        <li><span class="num">1.</span><span class="subj">Matematyka</span><span class="room">204</span><span class="time">08:00–08:45</span></li>
+                        <li><span class="num">2.</span><span class="subj">Język polski</span><span class="room">205</span><span class="time">08:55–09:40</span></li>
+                        <li class="changed"><span class="num">3.</span><span class="subj">Fizyka</span><span class="room">12</span><span class="time">09:50–10:35</span></li>
+                        <li><span class="num">4.</span><span class="subj">Wychowanie fizyczne</span><span class="room">sg</span><span class="time">10:45–11:30</span></li>
+                        <li class="cancelled"><span class="num">5.</span><span class="subj">Historia</span><span class="room">108</span><span class="time">11:40–12:25</span></li>
+                      </ol>
+                    </div>
+                    <div class="app-card">
+                      <div class="app-card-head"><b>Nadchodzące sprawdziany</b><span>więcej ›</span></div>
+                      <div class="app-row"><span>Sprawdzian · Matematyka</span><span class="when">16 gru</span></div>
+                      <div class="app-row"><span>Kartkówka · Fizyka</span><span class="when">18 gru</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="app-tabs" aria-hidden="true">
+                  <div class="app-tab on">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg></span>
+                    <span>Start</span>
+                  </div>
+                  <div class="app-tab">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="2.4"/></svg></span>
+                    <span>Oceny</span>
+                  </div>
+                  <div class="app-tab">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+                    <span>Plan</span>
+                  </div>
+                  <div class="app-tab">
+                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+                    <span>Więcej</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="arrow arrow-next" data-theme-next aria-label="Następny motyw">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+
+        <div class="section-center">
+          <div class="seg" role="group" aria-label="Motyw">
+            <button type="button" class="is-active" data-theme-btn="dark" aria-pressed="true">Ciemny</button>
+            <button type="button" data-theme-btn="amoled" aria-pressed="false">AMOLED</button>
+            <button type="button" data-theme-btn="glass" aria-pressed="false">Szkło</button>
+            <button type="button" data-theme-btn="light" aria-pressed="false">Jasny</button>
+          </div>
+
+          <div class="accent-picker">
+            <div class="accent-label" id="accent-label">Kolor akcentu</div>
+            <div class="accents" role="group" aria-labelledby="accent-label">
+              <button type="button" class="swatch is-active" style="--c:#E7B567" data-accent="#E7B567" aria-pressed="true" title="Złoty" aria-label="Złoty"></button>
+              <button type="button" class="swatch" style="--c:#F0A050" data-accent="#F0A050" aria-pressed="false" title="Pomarańczowy" aria-label="Pomarańczowy"></button>
+              <button type="button" class="swatch" style="--c:#E8795E" data-accent="#E8795E" aria-pressed="false" title="Koralowy" aria-label="Koralowy"></button>
+              <button type="button" class="swatch" style="--c:#E66D9A" data-accent="#E66D9A" aria-pressed="false" title="Różowy" aria-label="Różowy"></button>
+              <button type="button" class="swatch" style="--c:#B58CF0" data-accent="#B58CF0" aria-pressed="false" title="Fioletowy" aria-label="Fioletowy"></button>
+              <button type="button" class="swatch" style="--c:#7C9CF5" data-accent="#7C9CF5" aria-pressed="false" title="Niebieski" aria-label="Niebieski"></button>
+              <button type="button" class="swatch" style="--c:#5AB4E8" data-accent="#5AB4E8" aria-pressed="false" title="Błękitny" aria-label="Błękitny"></button>
+              <button type="button" class="swatch" style="--c:#4FCFC0" data-accent="#4FCFC0" aria-pressed="false" title="Turkusowy" aria-label="Turkusowy"></button>
+              <button type="button" class="swatch" style="--c:#5FCF96" data-accent="#5FCF96" aria-pressed="false" title="Miętowy" aria-label="Miętowy"></button>
+              <button type="button" class="swatch" style="--c:#A6D65A" data-accent="#A6D65A" aria-pressed="false" title="Limonkowy" aria-label="Limonkowy"></button>
+              <button type="button" class="swatch swatch-wall" style="--c:#8AB4F8" data-accent="#8AB4F8" aria-pressed="false" title="Z tapety (Android 12+)" aria-label="Kolor z tapety (Android 12+)"></button>
+            </div>
+            <p class="accent-note">Ostatni akcent przejmuje kolory z tapety na Androidzie 12+.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pobierz">
+      <div class="wrap download-grid">
+        <div class="download-main">
+          <div class="download-head">
+            <img src="assets/icon-256.png" alt="" width="56" height="56">
+            <h2>Dziennik na Androida</h2>
+          </div>
+          <p class="download-lead">Najnowsza wersja to <span data-rel-version>0.1.37</span> (<span data-rel-size>3,5 MB</span>, <span data-rel-date>27 grudnia 2026</span>). Android 8.0 lub nowszy, za darmo, bez reklam.</p>
+          <div class="download-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/Adasieqk/dziennik-releases/releases/latest/download/Dziennik.apk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Pobierz Dziennik.apk
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/Adasieqk/dziennik-releases/releases">Wszystkie wydania</a>
+          </div>
+          <p class="download-note">Dziennik powstał dla uczniów ZS nr 1 w Gorlicach (technikum i liceum) i przepuszcza tylko konta tej szkoły. Znalazłeś błąd albo masz pomysł? <a class="inline-link" href="https://github.com/Adasieqk/dziennik-releases/issues">Napisz na GitHubie</a>.</p>
+        </div>
+
+        <div class="download-side">
+          <h3>Jak zacząć</h3>
+          <ol class="steps">
+            <li><b>Pobierz plik APK</b><span>Plik pochodzi z publicznego repozytorium wydań na GitHubie.</span></li>
+            <li><b>Pozwól na instalację</b><span>Android zapyta o zgodę dla przeglądarki albo menedżera plików, z którego otworzysz plik.</span></li>
+            <li><b>Zaloguj się kontem eduVULCAN</b><span>Dane logowania trafiają tylko do eduVULCAN. Aplikacja sama poinformuje, gdy pojawi się nowa wersja.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="./" aria-label="Dziennik — strona główna">
+            <img src="assets/icon-64.png" alt="" width="30" height="30">
+            <span>Dziennik</span>
+          </a>
+          <p>Nieoficjalny, prywatny klient eduVULCAN na Androida. Nie jest powiązany z VULCAN Sp. z o.o. ani ze szkołą.</p>
+        </div>
+        <nav class="footer-links" aria-label="Stopka">
+          <a href="#funkcje">Funkcje</a>
+          <a href="#wyglad">Wygląd</a>
+          <a href="#pobierz">Pobierz</a>
+          <a href="https://github.com/Adasieqk/dziennik-releases/releases">Wydania</a>
+          <a href="https://github.com/Adasieqk/dziennik-releases/issues">Błędy i pomysły</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Dziennik · napisane w Kotlinie i Jetpack Compose</p>
+        <p><a class="footer-top-link" href="#top">Do góry ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dziennik na iPhone — prywatna wersja testowa</title>
+  <meta name="description" content="Prywatny port Dziennika na iOS (SwiftUI). Wersja testowa, bez App Store.">
+  <meta name="theme-color" content="#0C0D11">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="Dziennik — strona główna">
+        <img src="../assets/icon-64.png" alt="" width="30" height="30">
+        <span>Dziennik</span>
+      </a>
+      <div class="header-actions">
+        <a class="lang" href="../en/ios/" hreflang="en" lang="en">EN</a>
+        <a class="btn btn-ghost btn-sm" href="../">Strona główna</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <p class="eyebrow">Prywatna wersja testowa · iOS 16+</p>
+    <h1>Dziennik na iPhonie</h1>
+    <p class="lead">Port Dziennika napisany w SwiftUI. Te same dane z eduVULCAN i te same funkcje co na Androidzie, bez App Store i bez widżetów. Powstał do prywatnych testów i nie jest podlinkowany ze strony głównej.</p>
+    <p class="status-pill">Stan na 27 grudnia 2026 · wersja 0.0.10 · wydanie ios-10</p>
+
+    <section class="doc-section">
+      <h2>Co jest zrobione, a czego nie ma</h2>
+      <div class="doc-grid">
+        <div class="doc-card">
+          <h3>Działa</h3>
+          <ul class="ok">
+            <li>logowanie przez eduVULCAN (ukryta przeglądarka, dwustopniowy formularz),</li>
+            <li>Start, oceny (lista, podsumowanie, średnie, wykluczanie przedmiotów), plan lekcji, frekwencja (dzień, podsumowanie, miesiące),</li>
+            <li>sprawdziany, zadania domowe, uwagi, ogłoszenia, zebrania,</li>
+            <li>wiadomości: skrzynki, wyszukiwanie, kosz, przywracanie, odpowiedź i przekazywanie, książka adresowa, szkice, załączniki,</li>
+            <li>ustawienia: motywy (ciemny, AMOLED, szkło, jasny), akcent, język PL/EN, powiadomienia, godziny ciszy, przypomnienia, próg frekwencji, konta,</li>
+            <li>rodzina, szkoła, plany szkoły (Optivum i ulubione), raport PDF/CSV, eksport .ics,</li>
+            <li>powiadomienia lokalne: plan dnia, przypomnienia o sprawdzianach i zadaniach, nowe oceny, wiadomości, frekwencja, uwagi, ogłoszenia, numerki; akcja „Odpowiedz” w powiadomieniu,</li>
+            <li>testy jednostkowe i CI (GitHub Actions).</li>
+          </ul>
+        </div>
+        <div class="doc-card">
+          <h3>Świadomie pominięte</h3>
+          <ul class="no">
+            <li>widżety iOS,</li>
+            <li>auto-aktualizacje i przycisk „Sprawdź aktualizacje”,</li>
+            <li>sprawdzanie integralności aplikacji,</li>
+            <li>skróty Siri i quick actions,</li>
+            <li>dokładny alarm numerku o 18:02 (iOS nie gwarantuje dokładnego zadania w tle),</li>
+            <li>wersja w App Store / TestFlight (wymaga płatnego konta Apple Developer).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Skąd pobrać plik IPA</h2>
+      <p>Repo z kodem jest prywatne. Najnowszy build to wydanie <strong>ios-10</strong> w prywatnym repozytorium; jeśli wydania nie ma, IPA leży w artefakcie najnowszego zielonego runu <strong>Actions → iOS</strong> (artefakty wygasają po 90 dniach). Zawsze wybieraj wydanie z największym numerem <code>ios-N</code>.</p>
+      <ol>
+        <li>Zaloguj się na GitHub na koncie, które ma dostęp do <strong>Adasieqk/dziennik</strong>.</li>
+        <li>Wejdź w <strong>Releases</strong> i pobierz <strong>Dziennik-ios.ipa</strong> z wydania z tagiem <code>ios-N</code>.</li>
+        <li>Pobieraj na komputer z Windows, z którego będziesz instalował aplikację na iPhonie.</li>
+      </ol>
+      <div class="download-actions">
+        <a class="btn btn-primary" href="https://github.com/Adasieqk/dziennik/releases/tag/ios-10">Wydanie ios-10</a>
+        <a class="btn btn-ghost" href="https://github.com/Adasieqk/dziennik/blob/main/ios/INSTRUKCJA_TESTOWANIA.md">Instrukcja testowania</a>
+        <a class="btn btn-ghost" href="https://github.com/Adasieqk/dziennik/actions/workflows/ios.yml">Actions → iOS</a>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Instalacja na iPhonie</h2>
+      <ol>
+        <li><strong>Przygotuj komputer.</strong> Zainstaluj iTunes i iCloud for Windows z instalatorów Apple (nie z Microsoft Store) oraz <a class="inline" href="https://sideloadly.io">Sideloadly</a>, potem podłącz iPhone’a kablem i zaufaj komputerowi.</li>
+        <li><strong>Włącz Tryb dewelopera</strong> na iPhonie: Ustawienia → Prywatność i bezpieczeństwo → Tryb dewelopera (iOS 16 i nowsze).</li>
+        <li><strong>Podpisz i wgraj IPA</strong> darmowym, prywatnym Apple ID w Sideloadly albo AltStore. Konta zarządzane przez szkołę lub firmę zwykle nie pozwalają na sideload.</li>
+        <li><strong>Zaktualizuj aplikację</strong>, pobierając nowe wydanie <code>ios-N</code> i instalując je na wierzch starej wersji — ustawienia i dane zostają.</li>
+      </ol>
+      <p>IPA jest niepodpisana, więc nie da się jej zainstalować wprost. Wymagany jest iOS 16.0 lub nowszy. Szczegóły, w tym podpisywanie i rozwiązywanie problemów, są w instrukcji testowania.</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>Uwagi</h2>
+      <p>Aplikacja była budowana i testowana w CI (symulator i archiwum). Test na prawdziwym iPhonie z prawdziwym kontem eduVULCAN to pierwszy test na urządzeniu.</p>
+      <p>Ta podstrona jest ukryta: nie ma do niej linku ze strony głównej, nie ma jej w sitemapie i ma <code>noindex, nofollow</code>. Linki powyżej prowadzą do prywatnego repozytorium i działają tylko po zalogowaniu na konto z dostępem.</p>
+    </section>
+
+    <p class="doc-foot"><a href="../">← Strona główna</a> · <a href="../en/ios/" hreflang="en" lang="en">English</a></p>
+  </main>
+</body>
+</html>
